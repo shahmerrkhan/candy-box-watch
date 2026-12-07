@@ -1,0 +1,43 @@
+:root {
+  /* Surfaces */
+  --paper: #eeeae3;
+  --ink: #111110;
+  --night: #0e0e0e;
+  --night-2: #181817;
+  --bone: #ede8df;
+
+  /* Finding colors: one flat color per type */
+  --c-moved: #ff6a1f;
+  --c-spot: #e4ff3a;
+  --c-likely: #d65cff;
+  --c-unsure: #ffffff;
+  --c-new: #22c08a;
+
+  /* Type */
+  --f-display: 'Anton', 'Impact', 'Arial Narrow', sans-serif;
+  --f-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  /* Space */
+  --gutter: clamp(18px, 4vw, 56px);
+  --bar-h: 60px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+:root[data-theme='light'] {
+  --bg: var(--paper);
+  --fg: var(--ink);
+  --muted: rgba(17, 17, 16, 0.58);
+  --line: rgba(17, 17, 16, 0.16);
+  --c-missing: #1f3bff;
+}
+
+:root[data-theme='dark'] {
+  --bg: var(--night);
+  --fg: var(--bone);
+  --muted: rgba(237, 232, 223, 0.56);
+  --line: rgba(237, 232, 223, 0.14);
+  --c-missing: #4460ff;
+}

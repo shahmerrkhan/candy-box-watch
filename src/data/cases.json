@@ -1,0 +1,570 @@
+{
+ "crop": [
+  230,
+  550,
+  728,
+  1515
+ ],
+ "cases": [
+  {
+   "id": "6-control",
+   "ref": "5-before",
+   "rows": [
+    {
+     "n": 1,
+     "status": "unchanged",
+     "score": 0.9,
+     "note": "",
+     "before": [
+      364,
+      1032,
+      502,
+      1179
+     ],
+     "after": [
+      362,
+      1033,
+      513,
+      1169
+     ]
+    },
+    {
+     "n": 2,
+     "status": "unchanged",
+     "score": 0.67,
+     "note": "",
+     "before": [
+      311,
+      579,
+      473,
+      657
+     ],
+     "after": [
+      312,
+      579,
+      473,
+      661
+     ]
+    },
+    {
+     "n": 3,
+     "status": "unchanged",
+     "score": 1.0,
+     "note": "",
+     "before": [
+      539,
+      892,
+      685,
+      1004
+     ],
+     "after": [
+      537,
+      892,
+      685,
+      1003
+     ]
+    },
+    {
+     "n": 4,
+     "status": "unchanged",
+     "score": 0.9,
+     "note": "",
+     "before": [
+      294,
+      928,
+      414,
+      1072
+     ],
+     "after": [
+      298,
+      926,
+      422,
+      1086
+     ]
+    },
+    {
+     "n": 5,
+     "status": "unchanged",
+     "score": 0.75,
+     "note": "",
+     "before": [
+      296,
+      1321,
+      440,
+      1476
+     ],
+     "after": [
+      312,
+      1328,
+      445,
+      1477
+     ]
+    },
+    {
+     "n": 6,
+     "status": "unchanged",
+     "score": 1.0,
+     "note": "",
+     "before": [
+      641,
+      738,
+      723,
+      874
+     ],
+     "after": [
+      636,
+      734,
+      723,
+      874
+     ]
+    },
+    {
+     "n": 7,
+     "status": "unchanged",
+     "score": 0.64,
+     "note": "",
+     "before": [
+      499,
+      1128,
+      608,
+      1297
+     ],
+     "after": [
+      499,
+      1140,
+      613,
+      1296
+     ]
+    },
+    {
+     "n": 8,
+     "status": "unchanged",
+     "score": 1.0,
+     "note": "",
+     "before": [
+      281,
+      1031,
+      382,
+      1191
+     ],
+     "after": [
+      282,
+      1030,
+      376,
+      1177
+     ]
+    },
+    {
+     "n": 9,
+     "status": "unchanged",
+     "score": 0.73,
+     "note": "",
+     "before": [
+      507,
+      1282,
+      659,
+      1421
+     ],
+     "after": [
+      526,
+      1270,
+      660,
+      1408
+     ]
+    },
+    {
+     "n": 10,
+     "status": "unchanged",
+     "score": 0.94,
+     "note": "",
+     "before": [
+      558,
+      707,
+      638,
+      850
+     ],
+     "after": [
+      554,
+      708,
+      644,
+      855
+     ]
+    },
+    {
+     "n": 11,
+     "status": "unchanged",
+     "score": 0.9,
+     "note": "",
+     "before": [
+      422,
+      1149,
+      509,
+      1263
+     ],
+     "after": [
+      386,
+      1124,
+      518,
+      1266
+     ]
+    },
+    {
+     "n": 12,
+     "status": "unchanged",
+     "score": 0.63,
+     "note": "pixels unchanged; detector weak or silent on one side",
+     "before": [
+      388,
+      879,
+      499,
+      1018
+     ],
+     "after": [
+      392,
+      872,
+      503,
+      1026
+     ]
+    },
+    {
+     "n": 13,
+     "status": "unchanged",
+     "score": 0.67,
+     "note": "pixels unchanged; detector weak or silent on one side",
+     "before": [
+      311,
+      1165,
+      396,
+      1298
+     ],
+     "after": [
+      306,
+      1164,
+      398,
+      1292
+     ]
+    },
+    {
+     "n": 14,
+     "status": "unchanged",
+     "score": 0.54,
+     "note": "pixels unchanged; detector weak or silent on one side",
+     "before": [
+      286,
+      1256,
+      420,
+      1400
+     ],
+     "after": [
+      287,
+      1272,
+      370,
+      1387
+     ]
+    },
+    {
+     "n": 15,
+     "status": "unsure",
+     "score": null,
+     "note": "pixels inconclusive",
+     "before": [
+      408,
+      1257,
+      531,
+      1341
+     ],
+     "after": [
+      385,
+      1252,
+      527,
+      1344
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7-changed",
+   "ref": "5-before",
+   "rows": [
+    {
+     "n": 1,
+     "status": "unchanged",
+     "score": 0.67,
+     "note": "",
+     "before": [
+      296,
+      1321,
+      440,
+      1476
+     ],
+     "after": [
+      314,
+      1335,
+      442,
+      1488
+     ]
+    },
+    {
+     "n": 2,
+     "status": "unchanged",
+     "score": 0.59,
+     "note": "",
+     "before": [
+      311,
+      1165,
+      396,
+      1298
+     ],
+     "after": [
+      307,
+      1178,
+      396,
+      1308
+     ]
+    },
+    {
+     "n": 3,
+     "status": "unchanged",
+     "score": 0.5,
+     "note": "",
+     "before": [
+      281,
+      1031,
+      382,
+      1191
+     ],
+     "after": [
+      275,
+      1034,
+      377,
+      1203
+     ]
+    },
+    {
+     "n": 4,
+     "status": "unchanged",
+     "score": 0.79,
+     "note": "",
+     "before": [
+      507,
+      1282,
+      659,
+      1421
+     ],
+     "after": [
+      506,
+      1283,
+      659,
+      1425
+     ]
+    },
+    {
+     "n": 5,
+     "status": "unchanged",
+     "score": 0.88,
+     "note": "",
+     "before": [
+      422,
+      1149,
+      509,
+      1263
+     ],
+     "after": [
+      378,
+      1123,
+      513,
+      1275
+     ]
+    },
+    {
+     "n": 6,
+     "status": "unchanged",
+     "score": 0.33,
+     "note": "pixels unchanged; detector weak or silent on one side",
+     "before": [
+      294,
+      928,
+      414,
+      1072
+     ],
+     "after": [
+      287,
+      924,
+      418,
+      1073
+     ]
+    },
+    {
+     "n": 7,
+     "status": "unchanged",
+     "score": 0.61,
+     "note": "pixels unchanged; detector weak or silent on one side",
+     "before": [
+      286,
+      1256,
+      420,
+      1400
+     ],
+     "after": [
+      283,
+      1258,
+      416,
+      1431
+     ]
+    },
+    {
+     "n": 8,
+     "status": "moved",
+     "score": 0.18,
+     "note": "",
+     "before": [
+      641,
+      738,
+      723,
+      874
+     ],
+     "after": [
+      639,
+      938,
+      726,
+      1078
+     ]
+    },
+    {
+     "n": 9,
+     "status": "spot changed",
+     "score": 1.0,
+     "note": "",
+     "before": [
+      388,
+      879,
+      499,
+      1018
+     ],
+     "after": [
+      364,
+      890,
+      504,
+      1022
+     ]
+    },
+    {
+     "n": 10,
+     "status": "unsure",
+     "score": null,
+     "note": "a neighbour may explain the change",
+     "before": [
+      408,
+      1257,
+      531,
+      1341
+     ],
+     "after": [
+      382,
+      1256,
+      529,
+      1348
+     ]
+    },
+    {
+     "n": 11,
+     "status": "spot changed",
+     "score": 1.0,
+     "note": "",
+     "before": [
+      499,
+      1128,
+      608,
+      1297
+     ],
+     "after": [
+      511,
+      1128,
+      608,
+      1306
+     ]
+    },
+    {
+     "n": 12,
+     "status": "unsure",
+     "score": null,
+     "note": "pixels inconclusive",
+     "before": [
+      558,
+      707,
+      638,
+      850
+     ],
+     "after": [
+      555,
+      708,
+      640,
+      855
+     ]
+    },
+    {
+     "n": 13,
+     "status": "spot changed",
+     "score": 1.0,
+     "note": "",
+     "before": [
+      364,
+      1032,
+      502,
+      1179
+     ],
+     "after": [
+      383,
+      1045,
+      532,
+      1129
+     ]
+    },
+    {
+     "n": 14,
+     "status": "unsure",
+     "score": null,
+     "note": "a neighbour may explain the change",
+     "before": [
+      311,
+      579,
+      473,
+      657
+     ],
+     "after": [
+      306,
+      575,
+      418,
+      663
+     ]
+    },
+    {
+     "n": 15,
+     "status": "missing",
+     "score": 0.9,
+     "note": "",
+     "before": [
+      539,
+      892,
+      685,
+      1004
+     ],
+     "after": null
+    },
+    {
+     "n": 16,
+     "status": "new",
+     "score": 1.0,
+     "note": "",
+     "before": null,
+     "after": [
+      306,
+      571,
+      559,
+      821
+     ]
+    }
+   ]
+  }
+ ]
+}

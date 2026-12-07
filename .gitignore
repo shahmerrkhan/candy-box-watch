@@ -1,0 +1,19 @@
+# allowlist: ignore everything, then allow only what the site needs
+*
+!.gitignore
+!index.html
+!package.json
+!package-lock.json
+!tsconfig.json
+!vite.config.ts
+!vercel.json
+!README*
+!src/
+!src/**
+!public/
+!public/photos/
+!public/photos/5-before.jpg
+!public/photos/6-control.jpg
+!public/photos/7-changed.jpg
+!scripts/
+!scripts/verify-cases.mjs
